@@ -42,16 +42,19 @@ The port is built on `portmain`. For the decompilation itself and how it was mad
 - HDR output
 - Frame rate limits of 30-300, or unlimited, and VSync
 
+**Audio**
+Stereo, 5.1, 7.1, Headphone HRTF sound output
+
 **Game**
 
 - Keyboard and mouse, and controllers with adjustable rumble
 - Field of view from 70 to 120
 - Adjustable crosshair size
-- Optional headphone mode with 3D sound (HRTF)
 
 **Modding**
 
 - A launcher that installs mods, turns them on and off, and sets their order
+- Mods made for the original game should work, needs some testing
 
 ## Requirements
 
