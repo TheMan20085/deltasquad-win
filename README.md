@@ -43,7 +43,8 @@ The port is built on `portmain`. For the decompilation itself and how it was mad
 - Frame rate limits of 30-300, or unlimited, and VSync
 
 **Audio**
-Stereo, 5.1, 7.1, Headphone HRTF sound output
+
+- Stereo, 5.1, 7.1, Headphone HRTF sound output
 
 **Game**
 
