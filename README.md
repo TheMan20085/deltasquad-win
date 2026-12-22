@@ -6,7 +6,7 @@
 ![CMake](https://img.shields.io/badge/build-CMake-064F8C?logo=cmake)
 ![decompiled](https://img.shields.io/badge/decompiled-100.00%25-blue)
 
-This fork is based off of ianfrombailey's deltasquad repository. It can be found here: https://github.com/ianfrombailey/deltasquad
+This fork is based off of ianfrombailey's deltasquad repository, which can be found [here](https://github.com/ianfrombailey/deltasquad))
 
 This is the Windows port (`portwin`) of Delta Squad, a decompilation of *Star Wars: Republic Commando* for the original Xbox. It runs the game natively on Windows, with a Vulkan or DirectX 11 renderer, a launcher and mod support.
 
